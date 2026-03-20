@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Elite Reads | Інвестиція у ваш інтелект</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;700&display=swap');
+        :root { --bg-deep: #050303; --light-train: #8b0000; --text-main: #f0f0f0; }
+        body { margin: 0; background-color: var(--bg-deep); color: var(--text-main); font-family: 'Montserrat', sans-serif; padding-bottom: 100px; }
+        
+        .bg-glow { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle at 50% 50%, #2a0000, #050303 70%); z-index: -1; opacity: 0.6; }
+
+        header { padding: 30px 60px; display: flex; justify-content: space-between; border-bottom: 1px solid #1a0000; }
+        .container { max-width: 1000px; margin: 80px auto; padding: 0 20px; }
+        
+    
+        .details-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-bottom: 100px; }
+        .detail-card { background: rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.1); padding: 50px; border-radius: 12px; transition: 0.4s; cursor: pointer; backdrop-filter: blur(10px); }
+        .detail-card:hover { border-color: var(--light-train); transform: translateY(-5px); background: rgba(139, 0, 0, 0.05); }
+        .detail-card h3 { color: var(--light-train); font-size: 1.8rem; margin-bottom: 20px; text-transform: uppercase; }
+        .detail-card .price { font-size: 2rem; font-weight: 700; margin-bottom: 30px; display: block; }
+        .detail-card ul { list-style: none; padding: 0; color: #ccc; }
+        .detail-card li { margin-bottom: 20px; padding-left: 30px; position: relative; font-size: 0.95rem; }
+        .detail-card li::before { content: '✓'; position: absolute; left: 0; color: var(--light-train); font-weight: bold; }
+        
+        table { width: 100%; border-collapse: separate; border-spacing: 0; background: rgba(0,0,0,0.5); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 8px; cursor: pointer; }
+        th, td { padding: 25px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        th { color: var(--light-train); text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; }
+        tr:hover { background: rgba(139, 0, 0, 0.15); }
+    </style>
+</head>
+<body>
+    <div class="bg-glow"></div>
+
+    <header>
+        <div style="font-weight: 700; letter-spacing: 4px;">ELITE_<span style="color: var(--light-train);">READS</span></div>
+        <nav><a href="index.html" style="color: #888; text-decoration: none; font-size: 0.8rem;">ГОЛОВНА</a></nav>
+    </header>
+
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 60px; font-weight: 200; text-transform: uppercase;">Оберіть свій рівень доступу</h2>
+        
+        <div class="details-grid">
+            <div class="detail-card" onclick="window.location='form.html';">
+                <h3>Essential</h3>
+                <span class="price">$49</span>
+                <ul>
+                    <li>20+ відібраних бестселерів.</li>
+                    <li>Доступ до архіву чек-листів.</li>
+                    <li>Базова підтримка спільноти.</li>
+                    <li>Формат: Digital-only.</li>
+                </ul>
+            </div>
+            <div class="detail-card" onclick="window.location='form.html';">
+                <h3>Advanced</h3>
+                <span class="price">$129</span>
+                <ul>
+                    <li>Все з пакету Essential +</li>
+                    <li>Підбірка 3-х преміум-книг з доставкою.</li>
+                    <li>Щотижневі аудіо-саммарі (економія часу).</li>
+                    <li>Пріоритетна підтримка (відповідь за 2г).</li>
+                </ul>
+            </div>
+            <div class="detail-card" onclick="window.location='form.html';">
+                <h3>Elite</h3>
+                <span class="price">$299</span>
+                <ul>
+                    <li>Все з пакету Advanced +</li>
+                    <li>Персональна менторська сесія (1 год).</li>
+                    <li>Лімітоване видання у шкірі.</li>
+                    <li>Lifetime-доступ + оновлення назавжди.</li>
+                </ul>
+            </div>
+        </div>
+
+        
+
+        <h2 style="font-size: 1.5rem; margin-bottom: 40px; color: var(--text-dim); text-transform: uppercase;">Порівняльна матриця цінності</h2>
+        <table>
+            <thead><tr><th>Функція</th><th>Essential</th><th>Advanced</th><th>Elite</th></tr></thead>
+            <tbody>
+                <tr><td>Книжкова база</td><td>Цифрова</td><td>Цифрова + Фізична</td><td>Повний VIP</td></tr>
+                <tr><td>Підтримка</td><td>Стандартна</td><td>Пріоритетна</td><td>Особистий менеджер</td></tr>
+                <tr><td>Матеріали</td><td>Тільки тексти</td><td>Тексти + Аудіо</td><td>Повний доступ + Mentoring</td></tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
